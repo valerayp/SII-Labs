@@ -1,0 +1,29 @@
+Исходные тексты трёх учебных приложений включены в комплект. Код приложений распространяется
+на условиях GNU GPL v3. Текст лицензии приведён в разделе 2 файла EmguCV.txt.
+Сторонние компоненты и тестовые материалы сохраняют собственные условия использования.
+
+Emgu CV 4.12.0.5764 и среда выполнения Windows
+https://www.nuget.org/packages/Emgu.CV/4.12.0.5764
+https://www.nuget.org/packages/Emgu.CV.runtime.windows/4.12.0.5764
+https://github.com/emgucv/emgucv/tree/1c9c1dd8ad452e1cbe0ccb75395d19c6f71e3814
+https://www.nuget.org/packages/Emgu.runtime.windows.msvc.rt.x64/19.44.35214
+.NET 8.0.11 и ASP.NET Core
+https://github.com/dotnet/runtime
+https://github.com/dotnet/aspnetcore
+Каскады Хаара и примеры box.png, box_in_scene.png
+https://github.com/opencv/opencv/tree/4.12.0/data/haarcascades
+https://github.com/opencv/opencv/tree/4.12.0/samples/data
+NASA / scikit-image. Eileen Collins, astronaut.png
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut
+NASA, Expedition 65. ISS065-S-002 и ISS065-S-001
+https://images-assets.nasa.gov/image/iss065-s-002/iss065-s-002~medium.jpg
+https://images-assets.nasa.gov/image/iss065-s-001/iss065-s-001~medium.jpg
+Tesseract.js 5.1.1, tesseract.js-core 5.1.1 и модели rus, eng
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+https://github.com/tesseract-ocr/tessdata_fast
+Остальные примеры подготовлены для практических опытов по ЛР 2 и ЛР 3.
+
+Синтез русской речи для видеообзоров
+Piper, модель ru_RU-dmitri-medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/dmitri/medium
